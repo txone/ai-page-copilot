@@ -47,6 +47,10 @@
   },
   "repository": {
     "type": "git",
-    "url": ""
+    "url": "git+https://github.com/txone/ai-page-copilot.git"
+  },
+  "homepage": "https://github.com/txone/ai-page-copilot#readme",
+  "bugs": {
+    "url": "https://github.com/txone/ai-page-copilot/issues"
   }
 }
