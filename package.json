@@ -1,0 +1,52 @@
+{
+  "name": "ai-page-copilot",
+  "version": "1.0.0",
+  "description": "AI-powered popup copilot that controls same-origin pages via postMessage. Compatible with Chrome Built-in AI and custom LLM providers.",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    },
+    "./prompts": {
+      "types": "./dist/prompts.d.ts",
+      "import": "./dist/prompts.mjs",
+      "require": "./dist/prompts.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "ai",
+    "copilot",
+    "chrome-ai",
+    "postmessage",
+    "popup",
+    "page-control",
+    "llm",
+    "web-ai",
+    "assistant"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "typescript": "^5.4.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": ""
+  }
+}
